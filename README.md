@@ -56,6 +56,7 @@ _"A developer-focused reference hub for AI concepts, models, tools, skills, and 
 - Browse any topic directly on GitHub by navigating the folder structure above.
 - Clone the repo locally with `git clone` and open files in your editor of choice.
 - Contribute improvements or new content by opening a pull request against the main branch.
+- Press `.` on GitHub to open any file instantly in the browser editor for a quick read or minor fix.
 
 ## Contributing
 
