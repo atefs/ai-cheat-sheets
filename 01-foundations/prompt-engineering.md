@@ -13,6 +13,7 @@
 | System prompt | Separate standing instructions from the user turn | Setting persistent behaviour, rules, or context across a conversation |
 | Negative prompting | Explicitly state what the model should not do or include | Preventing unwanted content, formats, or hallucinated details |
 | XML-tagged prompts | Wrap sections of the prompt in XML tags | Improving structure and reducing ambiguity in complex multi-part prompts |
+| Self-Consistency | Sample multiple chain-of-thought completions independently and select the majority answer to improve reliability on reasoning tasks. |
 
 ## Few-Shot Example
 
