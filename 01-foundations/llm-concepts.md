@@ -29,6 +29,7 @@ The context window is the maximum number of tokens — including both the input 
 - A token is a unit of text that the model processes, typically a word fragment — for example, "unbelievable" is split into `["un", "bel", "iev", "able"]`.
 - Token count directly affects API cost (billed per token) and determines how much content fits in a single request.
 - A practical rule of thumb is ~4 characters per token for English text, or roughly 75 words per 100 tokens.
+- The [Tiktokenizer](https://tiktokenizer.vercel.app) web tool estimates token count for any model interactively without writing code.
 
 ```python
 # requires: pip install tiktoken
