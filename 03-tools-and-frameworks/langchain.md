@@ -110,6 +110,7 @@ print(result["output"])
 
 - Use LangChain when you need a battle-tested set of integrations and abstractions to quickly wire together LLMs, retrievers, and tools without writing boilerplate.
 - Use LangChain when building multi-step pipelines that combine document loading, chunking, embedding, retrieval, and generation in a single composable chain.
+- Use LangChain when you need streaming output; every LCEL chain exposes a `.stream()` method that yields tokens incrementally rather than waiting for the full completion.
 - Avoid LangChain when your application requires only a single direct LLM call with no chaining, as the abstraction overhead is unnecessary for that use case.
 
 ## References
