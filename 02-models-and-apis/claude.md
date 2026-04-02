@@ -128,6 +128,7 @@ print(message.content[0].text)
 
 - Prompt caching stores a prefix of the input prompt server-side so that subsequent API calls reusing the same prefix skip reprocessing, reducing both latency and cost for the cached portion.
 - Use it when you send the same large system prompt, long document, or tool definitions repeatedly across many requests — the cache benefit grows with the number of reuses and the size of the cached block.
+- The minimum cacheable block size is 1,024 tokens for Claude Sonnet 4.6 and Haiku 4.5, and 2,048 tokens for Claude Opus 4.6; blocks smaller than the minimum are not eligible and are processed without caching.
 - Enable caching by adding `"cache_control": {"type": "ephemeral"}` to the content block you want cached; for example, add it to a system prompt content block or to a document content block in the `messages` array.
 
 ## Rate Limits & Pricing
