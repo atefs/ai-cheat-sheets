@@ -35,6 +35,7 @@ Documents → Chunking → Embedding → Vector Store
 - **Top-k selection** — start at k=3–5 and increase only if answers consistently lack detail; higher k increases context length and cost without always improving quality.
 - **Similarity threshold** — set a minimum cosine similarity (e.g., 0.75) to filter irrelevant results; without a threshold, low-quality chunks pollute the context window.
 - **Hybrid search** — combine dense (embedding-based) and sparse (BM25 keyword) retrieval to cover both semantic similarity and exact keyword matches, improving recall for technical queries.
+- **MMR (Maximal Marginal Relevance)** — select retrieved chunks that are both relevant to the query and dissimilar to each other, reducing redundancy when the same passage appears across multiple stored chunks.
 - **Re-ranking** — use a cross-encoder model to re-score the top-k candidates after initial retrieval; cross-encoders are slower than bi-encoders but more accurate at ranking relevance.
 
 ## Common Failure Modes
