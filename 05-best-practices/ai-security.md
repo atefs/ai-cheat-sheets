@@ -72,6 +72,11 @@ def sanitise_user_input(user_input: str, max_length: int = 2000) -> str:
 - [ ] Never execute LLM-generated code without sandboxing or explicit human review.
 - [ ] Log only sanitised prompts and responses with PII masked and a defined retention policy.
 
+## References
+
+- [OWASP LLM Top 10](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework)
+
 **See also:** [Agent Design Patterns](agent-design-patterns.md) · [Prompting Best Practices](prompting-best-practices.md)
 
 ---
