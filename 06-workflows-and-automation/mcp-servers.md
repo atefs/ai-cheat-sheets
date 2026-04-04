@@ -26,6 +26,7 @@ AI Host (Claude) ↔ MCP Client ↔ MCP Server ↔ [Tool / Data Source]
 | Tool | A callable function exposed by a server that the AI model can invoke to perform an action or retrieve data. |
 | Resource | A read-only data item (file, database record, API response) that a server makes available for the model to reference. |
 | Prompt | A reusable prompt template defined by the server that the host can surface to the user as a slash command or shortcut. |
+| Transport | The communication channel between client and server; MCP supports stdio for local subprocesses and HTTP/SSE for remote servers. |
 
 ## Available MCP Servers
 
