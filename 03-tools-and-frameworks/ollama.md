@@ -76,6 +76,10 @@ print(response["message"]["content"])
 - gemma — `ollama pull gemma`
 - qwen2 — `ollama pull qwen2`
 
+## Environment Variables
+
+Set `OLLAMA_HOST=0.0.0.0:11434` to expose Ollama on the local network instead of localhost only; pair this with a firewall rule to limit access to trusted clients.
+
 **See also:** [Open Source Models](../02-models-and-apis/open-source-models.md) · [HuggingFace](huggingface.md)
 
 ---
