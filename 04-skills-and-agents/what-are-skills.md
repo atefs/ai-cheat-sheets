@@ -48,6 +48,7 @@ Keep it focused on outcomes, not implementation details.]
 - The agent receives a user request describing a task or asking for help with a specific type of work.
 - The agent reads the `description` fields of all skills mounted at the configured skills directory path.
 - The agent matches the user's request semantically against each skill's `description` field, looking for alignment with the trigger phrases and excluding mismatches flagged with "do NOT use for".
+- If no skill matches, the agent proceeds using only its system prompt and the user's message, without any skill-specific guidance.
 - If a match is found, the agent reads the full `SKILL.md` and follows its instructions, Quick Reference table, and Critical Rules before proceeding with the task.
 
 ## Skill vs System Prompt vs Tool
