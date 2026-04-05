@@ -49,6 +49,7 @@ The Supervisor decomposes an incoming task into sub-tasks, dispatches each to th
 - The tool's description must be specific enough for the agent to choose it without ambiguity — include what it does, what inputs it expects, and any notable limitations or failure modes.
 - Define explicit input types and output types in the tool schema so the model generates valid arguments and downstream code can safely consume the result.
 - Handle errors inside the tool and return a structured error message rather than raising an exception; an unhandled exception crashes the agent loop, while a structured error lets the agent decide how to recover.
+- Summarise or truncate long tool outputs before returning them; a tool that returns thousands of tokens risks saturating the context window and degrading reasoning on subsequent steps.
 
 ## When NOT to Use Agents
 
