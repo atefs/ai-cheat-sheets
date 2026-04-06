@@ -10,6 +10,8 @@
 | o3 | Reasoning model | 200,000 tokens | Complex multi-step reasoning, math, science, code |
 | o4-mini | Fast reasoning model | 200,000 tokens | Cost-effective reasoning with lower latency than o3 |
 
+o3 and o4-mini produce internal reasoning tokens that are not visible in the response but are counted in usage billing. Control reasoning depth with the `reasoning_effort` parameter (`low`, `medium`, or `high`).
+
 ## API Quickstart
 
 ```python
