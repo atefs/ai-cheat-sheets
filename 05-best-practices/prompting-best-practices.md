@@ -22,6 +22,7 @@
 | Test your prompt against edge cases and unusual inputs | Only test the happy path and assume the model generalises correctly |
 | Adjust one prompt element at a time and re-evaluate after each change | Rewrite the entire prompt after one failure without diagnosing the root cause |
 | Use the system prompt to set persistent rules and role | Repeat standing instructions in every user message, increasing token cost |
+| Use delimiters (XML tags, triple quotes) to separate instruction text from input data | Mix instruction and input data in one unstructured block with no visual separation |
 
 ## Prompt Anti-Patterns
 
