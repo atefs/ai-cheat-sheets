@@ -30,6 +30,8 @@ docker run -d \
   docker.n8n.io/n8nio/n8n
 ```
 
+For concurrent execution, add `-e EXECUTIONS_MODE=queue` and a Redis connection string to the Docker run command; queue mode offloads workflow runs to background workers so the main process does not block.
+
 ## Example Workflow Pattern
 
 ```text
