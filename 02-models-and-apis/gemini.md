@@ -65,6 +65,7 @@ print(response.text)
 
 - [Google AI Studio](https://aistudio.google.com/)
 - [Vertex AI Generative AI Documentation](https://cloud.google.com/vertex-ai/generative-ai/docs/overview)
+- [Grounding with Google Search](https://ai.google.dev/gemini-api/docs/grounding)
 
 **See also:** [OpenAI](openai.md) · [LLM Concepts](../01-foundations/llm-concepts.md)
 
