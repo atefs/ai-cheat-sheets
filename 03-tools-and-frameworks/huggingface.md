@@ -93,6 +93,10 @@ peft_model.print_trainable_parameters()
 - [HuggingFace Documentation Hub](https://huggingface.co/docs)
 - [Transformers Library Docs](https://huggingface.co/docs/transformers/index)
 
+## GPU Acceleration
+
+Pass `device_map="auto"` to `from_pretrained()` to let the `accelerate` library automatically distribute model weights across all available GPUs, avoiding manual device placement.
+
 **See also:** [Open Source Models](../02-models-and-apis/open-source-models.md) · [Ollama](ollama.md)
 
 ---
