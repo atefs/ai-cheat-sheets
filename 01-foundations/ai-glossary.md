@@ -64,6 +64,8 @@
 
 ### S
 
+**Softmax** — A function that converts a vector of raw model logits into a probability distribution over the vocabulary at each decoding step; the model samples the next token from this distribution.
+
 **Skill** — A packaged, reusable set of instructions or tools that can be loaded into an AI coding agent (such as Claude Code) to give it domain-specific capabilities or enforce specific workflows.
 
 **System Prompt** — Instructions passed to a model before the user turn that establish its persona, constraints, and standing rules for the entire conversation.
