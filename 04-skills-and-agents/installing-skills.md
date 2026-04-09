@@ -28,6 +28,7 @@
 2. Clone the repository into `/mnt/skills/public/<skill-name>/` — for example: `git clone https://github.com/org/skill-pdf /mnt/skills/public/pdf`.
 3. Verify that `SKILL.md` exists at the root of the cloned folder: `ls /mnt/skills/public/<skill-name>/SKILL.md`.
 4. Test by sending a trigger phrase to your agent and confirming it reads the skill before responding.
+5. To pin a specific version, check out a tagged release after cloning: `git -C /mnt/skills/public/<skill-name> checkout v1.0.0`.
 
 ## Installing a Custom Skill
 
