@@ -32,6 +32,7 @@ Each entry shows the skill name, what it does, trigger phrases, and any notable 
 
 | Skill | Trigger phrases | What it handles | Notable rules |
 |---|---|---|---|
+| `code-review` | "review this code", "check my PR", "look for issues" | Performs a structured code review with severity ratings and concrete improvement suggestions for each finding. |
 | `skill-creator` | "create a new skill", "write a SKILL.md", "build a skill for" | Scaffolding new `SKILL.md` files that follow the full template with all required sections and a well-formed description field | Never publish a skill without at least 3 confirmed trigger phrases tested against the agent. |
 
 ## Skill Quality Signals
