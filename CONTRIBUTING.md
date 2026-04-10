@@ -19,6 +19,7 @@ Contributions are welcome — whether you're fixing a typo, adding a new code sn
 - No promotional or affiliate content.
 - Keep entries factual and technically accurate.
 - Update `_Last updated: YYYY-MM_` when editing a file.
+- AI-generated content is welcome but must be verified for accuracy before submission; include a note in the PR if the content was drafted with AI assistance.
 
 ## File Naming Rules
 
