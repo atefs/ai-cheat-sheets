@@ -93,6 +93,10 @@ print(response)
 - [LlamaIndex Documentation](https://docs.llamaindex.ai/)
 - [LlamaIndex GitHub Repository](https://github.com/run-llama/llama_index)
 
+## Document Parsing
+
+Use `LlamaParse` for complex document types such as PDFs with tables or scanned images when `SimpleDirectoryReader` produces incomplete or unstructured output; LlamaParse returns clean, layout-aware Markdown.
+
 **See also:** [LangChain](langchain.md) · [RAG Best Practices](../05-best-practices/rag-best-practices.md)
 
 ---
