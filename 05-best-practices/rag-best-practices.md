@@ -61,7 +61,7 @@ Documents → Chunking → Embedding → Vector Store
 |---|---|
 | LangChain | Provides pre-built RAG chain components including document loaders, text splitters, and retrieval chains |
 | LlamaIndex | Offers first-class indexing and query engine primitives optimised for document-centric RAG pipelines |
-| Ragas | Evaluates RAG pipeline quality using faithfulness, relevancy, and context metrics against a test set |
+| Ragas | Evaluates RAG pipeline quality; run `ragas.evaluate()` against a test set to produce per-metric scores for faithfulness, relevancy, context precision, and recall |
 | Chroma | Open-source, embeddable vector database suitable for local development and prototyping |
 | Pinecone | Managed vector database service with built-in metadata filtering and horizontal scaling |
 | Weaviate | Open-source vector database with native hybrid search (vector + BM25) and a GraphQL API |
