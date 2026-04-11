@@ -118,6 +118,10 @@ print(result["output"])
 - [LangChain Python Docs](https://python.langchain.com/docs/introduction/)
 - [LangChain Expression Language (LCEL) Docs](https://python.langchain.com/docs/concepts/lcel/)
 
+## Version Notes
+
+LangChain v0.3 (October 2024) dropped Python 3.8 support, made Pydantic v2 the default, and moved provider integrations to `langchain-community`. See the [v0.3 migration guide](https://python.langchain.com/docs/versions/migrating_chains/) when upgrading from v0.1.
+
 **See also:** [LlamaIndex](llamaindex.md) · [RAG Best Practices](../05-best-practices/rag-best-practices.md)
 
 ---
