@@ -94,6 +94,8 @@ if __name__ == "__main__":
     mcp.run()
 ```
 
+In production, validate all inputs inside your tool functions and never return sensitive environment variables or internal credentials in tool output.
+
 ## References
 
 - [MCP Specification](https://spec.modelcontextprotocol.io/)
