@@ -76,6 +76,7 @@ print(f"Dimensions: {len(embedding)}")  # e.g. 1536 for text-embedding-3-small
 
 ## Inference Modes
 
+- **Function calling** — the model returns a structured JSON payload matching a defined tool schema instead of prose, enabling deterministic integration with downstream code without parsing free text.
 - **Streaming** — the model returns tokens incrementally as they are generated, suitable for chat interfaces and any UX requiring low perceived latency.
 - **Batch** — multiple requests are grouped and processed together off peak; use it for high-volume, non-interactive workloads where latency is not critical.
 - **Async** — requests are submitted and results are polled or delivered via webhook, allowing the calling process to do other work while waiting; ideal for long-running tasks in pipelines.
