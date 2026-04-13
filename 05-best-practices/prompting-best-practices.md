@@ -62,6 +62,10 @@ Return a Markdown table with columns: | Model | Context | Best for |
 - Add 1–2 worked examples for non-obvious behaviour — for example, how to handle ambiguous input, how to format a table with missing data, or when to ask a clarifying question.
 - State explicitly what the agent must NOT do as a separate section at the end of the system prompt, so it is not buried in positive instructions.
 
+## JSON Output Tips
+
+For JSON output, include a literal schema example rather than describing the structure in prose; models produce fewer key-name errors when shown a concrete object alongside the field descriptions.
+
 ## Iterative Prompting
 
 1. **Start broad** — send an initial prompt and evaluate the full output to get a baseline; do not pre-optimise before seeing the first result.
