@@ -69,6 +69,10 @@ print(result)
 | Longest context window | Llama 3.1 8B or 70B (128K tokens) |
 | No data leaving your device | Any model pulled with `ollama pull` and run via `ollama run` |
 
+## Quantisation
+
+Quantised models (e.g., Q4_K_M) reduce memory requirements significantly with minimal quality loss — a 7B model at Q4 typically runs in 4–5 GB of VRAM versus ~14 GB at full float16 precision. Use `ollama pull llama3:8b-instruct-q4_K_M` to pull a specific quant.
+
 **See also:** [Ollama](../03-tools-and-frameworks/ollama.md) · [HuggingFace](../03-tools-and-frameworks/huggingface.md)
 
 ---
