@@ -47,6 +47,7 @@ def sanitise_user_input(user_input: str, max_length: int = 2000) -> str:
 - Classify the intent of user input before routing it — for example, use a fast classifier to detect jailbreak patterns or off-topic requests before passing them to the main LLM.
 - Never concatenate raw user input directly into a system prompt; always insert it via a dedicated user-turn placeholder that is structurally separated from the instruction context.
 - Validate structured inputs (JSON payloads, form fields) against a strict schema before processing, rejecting unexpected keys or value types at the boundary.
+- Prefer allow-lists over deny-lists for input filtering; an allow-list of expected patterns is easier to reason about and does not need updating as new attack variants emerge.
 
 ## Output Filtering
 
