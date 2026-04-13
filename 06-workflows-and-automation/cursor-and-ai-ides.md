@@ -67,6 +67,7 @@ claude
 | Add unit tests | "Write Jest unit tests for the function below; cover the happy path, a null input, and at least two edge cases." |
 | Explain a code block | "Explain what this code does step by step; assume I understand JavaScript but am unfamiliar with this codebase." |
 | Fix a bug | "This function returns undefined when the input array is empty; fix the bug without changing the function signature or breaking existing tests." |
+| Generate API docs | "Generate JSDoc comments for every function in this file; include @param, @returns, and @throws tags where applicable." |
 | Generate TypeScript types from a JSON sample | "Generate TypeScript interfaces for the JSON object below; use strict types with no `any` and export each interface." |
 
 ## References
